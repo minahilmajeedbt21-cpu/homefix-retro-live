@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HomeFix: Lahore home tech care</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--cr:#F4F0E1;--bg:#E6DEC8;--red:#C83E2B;--bl:#23359D;--gr:#2A7B56;--mu:#E5B724;--ink:#181818}
+html{scroll-behavior:smooth}
+body{background:var(--cr) repeating-linear-gradient(0deg,transparent 0 3px,#1811 3px 4px);color:var(--ink);font-family:'IBM Plex Sans',sans-serif}
+body h1,body h2,body h3{font-family:Fraunces,serif;font-weight:900;line-height:1}
+body h2{font-size:2.2rem;margin-bottom:1.2rem}
+.mono{font-family:'IBM Plex Mono',monospace}
+.box{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:var(--bg)}
+.btn{border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:.6rem 1rem;font-weight:600;background:var(--cr);display:inline-block}
+.btn:active{transform:translate(4px,4px);box-shadow:none}
+.red{background:var(--red);color:#fff}.blue{background:var(--bl);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+body input,body textarea,body select{border:2px solid var(--ink);background:#fffdf4;color:var(--ink);padding:.5rem;width:100%}
+section{max-width:70rem;margin:auto;padding:3rem 1rem}
+.rules{background:repeating-linear-gradient(transparent 0 15px,#c83e2b55 15px 16px)}
+svg *{transform-box:fill-box;transform-origin:center;stroke-linejoin:round}
+.dev svg{width:100%;height:110px;stroke:var(--ink);stroke-width:2}
+.dev[aria-pressed=true]{background:var(--mu)}
+.dev:hover .a,.dev:focus .a,.dev[aria-pressed=true] .a,.live .a{animation-play-state:running}
+.a{animation:2s linear infinite paused}
+.scan{animation-name:scan}.blink{animation-name:blink;animation-duration:.8s}.spin{animation-name:spin}.wave{animation-name:wave}.pan{animation-name:pan;animation-timing-function:ease-in-out}.fill{animation-name:fill;transform-origin:left!important}.sway{animation-name:sway}
+.d2{animation-delay:.25s}.d3{animation-delay:.5s}
+@keyframes scan{from{transform:translateY(-4px)}to{transform:translateY(42px)}}
+@keyframes blink{50%{opacity:.15}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes wave{0%{opacity:0;transform:translateY(-5px)}50%{opacity:1}100%{opacity:0;transform:translateY(7px)}}
+@keyframes pan{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(14deg)}}
+@keyframes fill{from{transform:scaleX(.1)}to{transform:scaleX(1)}}
+@keyframes sway{50%{transform:translateY(3px)}}
+.cd{border-radius:50%;aspect-ratio:1;border:2px solid var(--ink);background:radial-gradient(circle,var(--cr) 0 7%,var(--bl) 8% 23%,transparent 24%),conic-gradient(#ddd,#f8e58a,#ccc,#8fd8e8,#999,#eee,#e8a5c8,#bbb,#ddd);animation:spin 14s linear infinite}
+.crt{background:#0d2117;color:#8df0b8}
+.crt input,.crt textarea,.crt select{background:#08150f;color:#8df0b8;border-color:#2A7B56}
+.space{position:relative;overflow:hidden;background:radial-gradient(circle,#23359D,#10101c 70%)}
+.grid3{position:absolute;left:-20%;right:-20%;height:90px;opacity:.5;background:repeating-linear-gradient(90deg,#cfe0ff 0 2px,transparent 2px 60px),repeating-linear-gradient(#cfe0ff 0 2px,transparent 2px 22px)}
+body dialog{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);background:var(--cr);width:min(32rem,94vw);padding:1.2rem}
+dialog::backdrop{background:#181818bb}
+.slip{background:#fffdf4;border:2px dashed var(--ink);padding:1rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header class="border-b-2 border-black">
+<div class="mono blue text-xs text-center py-1">ISSUE NO. 01 • LAHORE • EST. 2026</div>
+<nav class="max-w-6xl mx-auto flex flex-wrap gap-4 items-center p-3"><b class="text-3xl mr-auto" style="font-family:Fraunces">HomeFix</b><a href="#devices">Devices</a><a href="#ai">AI Diagnostic</a><a href="#pass">Rs. 500 Pass</a><a href="#" onclick="book();return false">Book</a><a class="btn red" href="tel:+923317999975">CALL 03317999975</a></nav></header>
+
+<section class="grid md:grid-cols-2 gap-8 items-center">
+<div><div class="rules border-y-4 border-black"><h1 class="text-7xl md:text-8xl tracking-tight">HomeFix</h1></div>
+<p class="text-2xl mt-3" style="font-family:Fraunces">Inspect. Support. Keep it Running.</p><p>Your Complete Home Technology Care Membership</p>
+<p class="box inline-block p-3 my-5 -rotate-2 font-semibold" style="background:var(--mu)">Rs. 500 / Month: Unlimited Inspection Visits!<br><small>Repairs and parts are charged separately, after your approval.</small></p><br>
+<a class="btn red mr-3 mb-3" href="#ai">RUN AI DIAGNOSTIC</a><a class="btn" href="#devices">EXPLORE DEVICES</a></div>
+<div class="box relative overflow-hidden h-80 live" style="background:#191c3a">
+<div class="cd absolute w-40 -left-8 -top-8"></div><div class="absolute w-24 h-24 rounded-full right-6 top-4" style="background:var(--mu)"></div>
+<div class="absolute right-0 bottom-0 w-40 h-40" style="background:var(--gr);clip-path:polygon(50% 0,100% 100%,0 100%)"></div>
+<div class="absolute left-4 bottom-4 w-16 h-16 rotate-12" style="background:var(--red)"></div>
+<svg viewBox="0 0 220 180" class="absolute inset-0 m-auto w-72" stroke="#181818" stroke-width="3">
+<path d="M30 15H190V135H30Z M75 135H145L160 165H60Z" fill="#E6DEC8"/><rect x="44" y="28" width="132" height="92" rx="12" fill="#0d2117"/>
+<g stroke="none" fill="#8df0b8" font-family="monospace" font-size="11"><text x="55" y="50">HOMEFIX DIAG v1</text><text x="55" y="70">8 DEVICE CLASSES</text><text x="55" y="90">SYSTEM OK</text><rect class="a blink" x="55" y="100" width="8" height="12"/><rect class="a scan" x="46" y="34" width="128" height="3" opacity=".3"/></g></svg></div>
+</section>
+
+<section id="devices"><h2>Pick the unit that’s acting up</h2>
+<div id="grid" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
+<ul class="flex flex-wrap gap-4 mt-6 mono text-sm"><li class="box px-4 py-2 rounded-full">✚ Device Health Checks</li><li class="box px-4 py-2 rounded-full">⚙ Basic Troubleshooting</li><li class="box px-4 py-2 rounded-full">☎ Free Consultation</li></ul>
+<p class="mt-4 font-semibold">Expert Technicians · At Your Home · Fast &amp; Reliable Service · Trusted in Pakistan</p></section>
+
+<div id="ai" class="space"><div class="grid3" style="top:0;transform:perspective(160px) rotateX(-35deg)"></div><div class="grid3" style="bottom:0;transform:perspective(160px) rotateX(35deg)"></div>
+<section class="relative py-24"><h2 class="text-white">AI Fault Triage Console</h2>
+<div class="grid md:grid-cols-2 gap-6 items-start">
+<div class="box crt mono p-4 space-y-3" style="background:#0d2117">
+<label class="block">&gt; Active unit<select id="dev"></select></label>
+<label class="block">&gt; Brand / model (optional)<input id="model"></label>
+<label class="block">&gt; Symptoms<textarea id="sym" rows="3" placeholder="e.g. AC running but not cooling"></textarea></label>
+<div id="pills" class="flex flex-wrap gap-2 text-xs"></div>
+<button class="btn red" onclick="run()">Run diagnosis</button></div>
+<div id="out" class="slip mono text-sm" aria-live="polite">No ticket yet. Describe a symptom and run the diagnosis.</div></div></section></div>
+
+<section id="pass"><div class="box p-5 relative overflow-hidden blue"><div class="cd absolute w-44 -right-12 -top-12"></div><div class="cd absolute w-28 -right-6 bottom-2"></div>
+<div class="relative max-w-xl"><h2>The Rs. 500 pass ledger</h2>
+<label class="block">Visits per year: <b id="nv"></b><input id="vis" type="range" min="1" max="36" value="12" oninput="calc()"></label>
+<label class="block my-3">Assumed pay-per-visit fee (Rs.)<input id="fee" type="number" min="0" value="1000" oninput="calc()"></label>
+<div id="ledger" class="mono box p-4 text-black" style="background:var(--cr)"></div></div></div></section>
+
+<footer class="border-t-4 border-black p-8 text-center space-y-2" style="background:var(--bg)"><h3 class="text-2xl">Keep Your Home Smart &amp; Worry-Free!</h3><p>Mian Plaza near Quanchi Bazar, Main Ferozpur Road, Lahore</p><p class="space-x-3"><a class="btn" href="tel:+923317999975">Call 03317999975</a><a class="btn" style="background:var(--gr);color:#fff" href="https://wa.me/923317999975" target="_blank" rel="noopener">WhatsApp</a></p><p class="mono text-xs">Intro to AI university project. Price ranges are illustrative estimates.</p></footer>
+<dialog id="dlg"></dialog>
+
+<script>
+const $=id=>document.getElementById(id), esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const R='fill="#C83E2B"',B='fill="#E6DEC8"',D='fill="#0d2117"',G='fill="#2A7B56"',Y='fill="#E5B724"',U='fill="#23359D"';
+const rect=(x,y,w,h,f,c='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" ${f} class="${c}"/>`;
+const dot=(x,y,r,f,c='')=>`<circle cx="${x}" cy="${y}" r="${r}" ${f} class="${c}"/>`;
+const line=(d,c='',s='#23359D')=>`<path d="${d}" fill="none" style="stroke:${s};stroke-width:3" class="${c}"/>`;
+/* rule: [fault, {keyword:weight}, safety step, low PKR, high PKR, urgency 0-2] */
+const DEV=[
+{n:'TVs & Monitors',t:'CRT, LED & Computing',art:rect(25,8,110,80,B)+rect(35,16,90,58,D)+[0,1,2,3,4].map(i=>rect(40+i*16,22,16,28,[Y,G,U,R,B][i],'a blink d'+(i%3+1))).join('')+rect(38,18,84,3,'fill="#8df0b8"','a scan')+rect(48,62,60,5,G,'a fill')+rect(55,88,50,12,B),
+r:[['Backlight or power board failure',{'no picture':4,'black screen':4,dim:3,backlight:4,'not turn':2},'Switch off at the wall. Do not open the back panel.',3500,12000,1],['Display panel or signal cable fault',{lines:3,flicker:3,crack:4,colour:2},'Unplug other sources and try another cable.',2000,25000,0]]},
+{n:'Laptops & Computers',t:'Computing & CRT/LED',art:rect(35,6,90,62,B)+rect(43,13,74,46,D)+rect(49,22,40,5,'fill="#8df0b8"','a fill')+rect(49,35,7,10,'fill="#8df0b8"','a blink')+rect(15,72,130,28,B)+dot(115,86,11,'fill="#ccc"','')+line('M115 77V95','a spin')+dot(30,86,4,R,'a blink')+dot(45,86,4,G,'a blink d2'),
+r:[['Overheating: blocked fan or dry thermal paste',{hot:3,heat:3,fan:3,'shuts down':4,noise:2},'Shut it down and keep the vents clear.',1500,4000,1],['Storage or operating system fault',{slow:3,boot:4,'blue screen':4,freez:3,hang:3},'Back up important files now.',2000,12000,0],['Battery or charging circuit fault',{battery:4,charg:4,swollen:4},'Unplug. Never press on a swollen battery.',3000,10000,1]]},
+{n:'Routers & Wi-Fi',t:'Networking',art:rect(30,65,100,30,B)+line('M45 65L35 30M115 65L125 30','', '#181818')+line('M65 45Q80 32 95 45','a blink')+line('M55 34Q80 12 105 34','a blink d2')+line('M45 23Q80-8 115 23','a blink d3')+[0,1,2,3].map(i=>dot(55+i*17,80,5,i%2?Y:G,'a blink d'+(i%3+1))).join(''),
+r:[['Wireless interference or poor router placement',{drop:4,disconnect:4,weak:3,slow:2,signal:2},'Restart the router and move it into the open.',500,2500,0],['Faulty adapter, router or ISP line',{'no internet':4,'red light':3,'not turn':3,los:3},'Check the cables. Do not bend the fibre.',1000,6000,1]]},
+{n:'ACs & Refrigerators',t:'HVAC & Cooling',art:rect(12,8,100,42,B)+line('M20 30H104M20 40H104','a sway','#181818')+line('M28 58q10 8 0 16t0 16','a wave')+line('M58 58q10 8 0 16t0 16','a wave d2')+line('M88 58q10 8 0 16t0 16','a wave d3')+rect(128,10,12,74,B)+dot(134,88,11,R)+rect(131,35,6,48,R,'a blink'),
+r:[['Low refrigerant or dirty filter and coil',{'not cool':5,cooling:3,warm:3,ice:3},'Switch off the compressor and clean the filter.',2500,9000,1],['Blocked drain or fan motor fault',{leak:3,water:3,noise:3,smell:2},'Cut power before wiping up water.',1500,8000,1]]},
+{n:'Microwaves',t:'Kitchen Electricals',art:rect(10,18,140,76,B)+rect(20,28,92,56,Y)+`<g class="a spin">${dot(66,66,17,'fill="#fff8"')}${rect(60,52,12,12,R)}</g>`+line('M42 50q6-7 0-14','a wave','#C83E2B')+line('M90 50q6-7 0-14','a wave d2','#C83E2B')+dot(131,40,9,U)+dot(131,68,9,U),
+r:[['Damaged waveguide cover or magnetron arcing',{spark:5,arc:4,burn:3},'Stop using it and unplug. Never open the casing: the capacitor can hold a lethal charge.',2000,8000,2],['Magnetron, diode or fuse failure',{'not heat':5,cold:3,'not turn':3},'Unplug it. Do not open the casing.',2000,7000,1]]},
+{n:'CCTV & Security',t:'Security Systems',art:line('M80 70V100M55 100H105','','#181818')+`<g class="a pan">${rect(35,28,80,44,B)+rect(112,36,24,28,U)+dot(128,50,8,D)+dot(50,42,6,R,'a blink')}<text x="50" y="65" font-size="12" stroke="none">REC</text></g>`,
+r:[['Power supply or cable fault',{'no video':5,offline:4,black:3,'no signal':4},'Do not touch exposed joints.',1000,5000,1],['Recorder storage, lens or night vision fault',{record:4,blur:3,night:3,dvr:3},'Keep the recorder ventilated.',800,9000,0]]},
+{n:'Solar & Inverters',t:'Solar & Electrical',art:`<path d="M30 15H140L120 70H10Z" ${U}/>`+line('M66 15L46 70M103 15L83 70M22 42H131','','#fff')+line('M45 18L30 65','a sway','#E5B724')+dot(147,15,10,Y,'a blink')+rect(40,80,75,20,B)+rect(44,84,66,12,G,'a fill')+rect(115,85,6,10,B),
+r:[['Inverter fault code: overload or wiring',{'red light':5,error:4,beep:3,trip:3,overload:4},'Reduce load and note the code. Do not touch DC wiring.',2000,15000,1],['Weak battery or dirty panels',{backup:4,battery:3,low:2,output:3,charg:3},'Stay off wet roofs and keep away from battery terminals.',1500,40000,0]]},
+{n:'Beauty & Personal Care',t:'Grooming Appliances',art:`<path d="M20 25h65q22 20 0 42H20Z" ${R}/><path d="M55 67L45 102H70L80 67Z" ${B}/>`+rect(8,30,14,32,B)+dot(68,46,12,Y)+line('M112 30q10-7 20 0t20 0','a wave')+line('M112 47q10-7 20 0t20 0','a wave d2')+line('M112 64q10-7 20 0t20 0','a wave d3'),
+r:[['Motor or heating element overheating',{burn:5,smell:3,smoke:5,hot:3},'Unplug at once and do not reuse it.',800,3500,2],['Broken cord, switch or motor',{'not turn':4,'not work':4,cord:4,weak:3,slow:2},'Do not tape a damaged cord and keep using it.',500,3000,0]]}];
+const URG=['LOW','MEDIUM','URGENT'],HAZ=/\b(burn|smoke|spark|water|shock|fire|melt)/i;
+let sel=0,last=null;
+$('grid').innerHTML=DEV.map((d,i)=>`<button class="dev box p-3 text-left" aria-pressed="false" onclick="pick(${i});$('ai').scrollIntoView()"><svg viewBox="0 0 160 110" aria-hidden="true">${d.art}</svg><h3 class="text-lg mt-2">${d.n}</h3></button>`).join('');
+$('dev').innerHTML=DEV.map((d,i)=>`<option value="${i}">${d.n}</option>`).join('');
+$('dev').onchange=e=>pick(+e.target.value);
+function pick(i){sel=i;last=null;$('dev').value=i;$('out').textContent='Unit selected: '+DEV[i].n+'. Describe the symptom and run the diagnosis.';[...$('grid').children].forEach((c,j)=>c.setAttribute('aria-pressed',i==j))}
+[['Solar inverter red light',6],['Hairdryer smells burnt',7],['AC not cooling',3],['Wi-Fi keeps dropping',2],['Microwave sparks inside',4]].forEach(([t,i])=>{const b=document.createElement('button');b.className='border border-current px-2 py-1';b.textContent=t;b.onclick=()=>{pick(i);$('sym').value=t};$('pills').append(b)});
+
+function run(){
+ const text=$('sym').value.trim().toLowerCase(),d=DEV[sel];
+ if(!text){$('out').textContent='Type a symptom first, or tap one of the examples.';return}
+ const scored=d.r.map(r=>{const m=Object.entries(r[1]).filter(([k])=>new RegExp('\\b'+k).test(text));return{r,m,s:m.reduce((a,x)=>a+x[1],0)}}).sort((a,b)=>b.s-a.s);
+ const top=scored[0],hit=top.s>0,haz=HAZ.test(text);
+ const conf=hit?Math.min(95,35+8*top.s):20;
+ const [fault,,safe,lo,hi,base]=hit?top.r:['Unclear: needs inspection',0,'If anything seems unsafe, switch it off and unplug it.',500,10000,1];
+ const u=haz?2:base;
+ const safety=haz?'Switch off the power only if it is safe to, and stop using the device. '+safe:safe;
+ last={i:sel,u,fault,conf,model:$('model').value.trim(),sym:$('sym').value.trim()};
+ $('out').innerHTML=`<b>HOMEFIX WORKSHOP TICKET</b><hr class="border-black my-2"><p>${d.n} ${esc(last.model)}</p><p class="text-lg font-semibold">${fault}</p><p>Match confidence: ${conf}%</p><p class="my-2 p-2 font-semibold ${u==2?'red':''}">Urgency: ${URG[u]}<br>${safety}</p><p>Estimated repair: Rs. ${lo.toLocaleString()} to ${hi.toLocaleString()}<br>Inspection Visit: Rs. 0 with Membership</p><button class="btn red my-3" onclick="book()">BOOK FREE INSPECTION</button>
+ <details class="border-t-2 border-black pt-2"><summary class="cursor-pointer font-semibold">View Decision Tree / Rule Trace</summary>
+ <p>1. IF device = "${d.n}" THEN load ${d.r.length} rules</p>${scored.map((x,n)=>`<p>2.${n+1} IF [${Object.entries(x.r[1]).map(([k,w])=>k+':'+w).join(', ')}]<br>THEN "${x.r[0]}"<br>matched: ${x.m.map(([k,w])=>k+' (+'+w+')').join(', ')||'none'} = ${x.s}</p>`).join('')}
+ <p>3. Highest score wins (tie: first rule).${hit?'':' No match, so fallback.'}</p><p>4. IF hazard word (burn, smoke, spark, water, shock, fire, melt) THEN URGENT: ${haz?'FIRED':'not fired'}</p><p>5. Confidence = ${hit?`min(95, 35 + 8 × ${top.s}) = ${conf}%`:'20% fallback'}. This is a rule-strength score, not a measured probability.</p></details>`;
+}
+
+function calc(){const n=+$('vis').value,f=Math.max(0,+$('fee').value),pay=n*f,save=pay-6000;$('nv').textContent=n;
+ $('ledger').innerHTML=`Pay per visit: Rs. ${pay.toLocaleString()}<br>Membership (12 × 500): Rs. 6,000<hr class="border-black my-2"><b>${save>=0?'You save':'Paying per visit is cheaper by'} Rs. ${Math.abs(save).toLocaleString()}</b>`}
+
+function book(){const l=last,d=DEV[l?l.i:sel],u=l?l.u:0;
+ $('dlg').innerHTML=`<h3 class="text-2xl mb-2">Book an inspection</h3>${l?`<p class="slip mono text-xs">${esc(l.sym)}<br>${l.fault} (${l.conf}%) ${URG[u]}</p>`:''}
+ <p class="my-2">Specialist: <b>${d.t} technician</b><br>Suggested slot: <b>${['Within 3 days','Within 24 hours','Priority: same day'][u]}</b></p>
+ <form onsubmit="confirmIt(event,'${d.t}',${u})" class="space-y-2"><input name="nm" required placeholder="Your name"><input name="ph" required type="tel" placeholder="Phone number"><input name="ad" required placeholder="Address in Lahore">
+ <label class="flex gap-2"><input type="checkbox" name="mem" class="!w-auto" checked>Care Membership (Rs. 500/month, visit fee Rs. 0)</label>
+ <button class="btn red">Create booking slip</button> <button type="button" class="btn" onclick="$('dlg').close()">Close</button></form>`;
+ $('dlg').showModal()}
+function confirmIt(e,tech,u){e.preventDefault();const f=new FormData(e.target),id='HF-'+Date.now().toString().slice(-6);
+ const msg=[`HomeFix booking ${id}`,f.get('nm'),f.get('ph'),f.get('ad'),`Specialist: ${tech}`,`Urgency: ${URG[u]}`,last?`${DEV[last.i].n} ${last.model}: ${last.sym}`:DEV[sel].n,f.get('mem')?'Member plan, visit Rs. 0':'Pay per visit'].join('\n');
+ $('dlg').innerHTML=`<pre class="slip mono text-xs whitespace-pre-wrap">${esc(msg)}</pre><p class="my-3">Your slip is ready but not sent yet. Send it on WhatsApp to request the visit.</p><a class="btn red" target="_blank" rel="noopener" href="https://wa.me/923317999975?text=${encodeURIComponent(msg)}">Send on WhatsApp</a> <button class="btn" onclick="$('dlg').close()">Close</button>`}
+calc();
+</script></body></html>
